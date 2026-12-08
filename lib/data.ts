@@ -65,7 +65,7 @@ export const experience: ExperienceEntry[] = [
   },
   {
     role: "Software Engineer Intern",
-    company: "University of Guelph OVC",
+    company: "Ontario Veterinary College, University of Guelph",
     location: "Guelph, ON",
     period: "September 2025 – December 2025",
     logo: "/logos/ovc-logo.png",
