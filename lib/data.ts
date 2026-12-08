@@ -36,10 +36,17 @@ export type ExperienceEntry = {
 */
 export const experience: ExperienceEntry[] = [
   {
+    role: "Teaching Assistant - Web Design and Development",
+    company: "University of Guelph",
+    location: "Guelph, ON",
+    period: "January 2027 – Present",
+    logo: "/logos/uofg-logo.png",
+  },
+  {
     role: "Application Developer",
     company: "Kenna",
     location: "Mississauga, ON",
-    period: "September 2026 – Present",
+    period: "September 2026 – December 2026",
     logo: "/logos/kenna-logo.png",
   },
   {
